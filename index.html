@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кусмагамбетов Руслан — веб-разработчик и UI-дизайнер</title>
+  <meta name="description" content="Портфолио Кусмагамбетов Руслан: разработка сайтов и интерфейсов.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="#home" class="logo">Руслан<span>.</span>К</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Открыть меню">
+    <label for="menu-toggle" class="burger" aria-hidden="true"><i></i><i></i><i></i></label>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#home">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#contacts" class="btn btn--small nav__cta">Связаться со мной</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <p class="hero__tag"><span class="dot"></span> Открыт к новым проектам</p>
+        <h1>Привет, я Кусмагамбетов Руслан</h1>
+        <p class="hero__lead">Веб-разработчик и UI-дизайнер. Делаю быстрые, понятные сайты и интерфейсы, которыми приятно пользоваться на любом устройстве, а так же занимаюсь монтажем видео и изображений.</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn">Посмотреть проекты</a>
+          <a href="#contacts" class="btn btn--ghost">Связаться</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>5 лет</strong> в дизайне</li>
+          <li><strong>40+</strong> завершённых проектов</li>
+          <li><strong>100%</strong> сдача в срок</li>
+        </ul>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="blob blob--a"></div>
+        <div class="blob blob--b"></div>
+        <svg class="avatar" viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Аватар Руслана">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+          </defs>
+          <rect width="320" height="380" rx="36" fill="url(#bg)"/>
+          <circle cx="160" cy="145" r="62" fill="#ffd9c2"/>
+          <path d="M96 138c0-48 30-70 66-70s62 22 62 62c-14-22-40-30-66-30s-48 10-62 38z" fill="#1b1d3a"/>
+          <path d="M40 380c0-82 52-128 120-128s120 46 120 128z" fill="#1b1d3a"/>
+          <path d="M130 252l30 40 30-40z" fill="#ffd9c2"/>
+          <circle cx="138" cy="150" r="5" fill="#1b1d3a"/><circle cx="182" cy="150" r="5" fill="#1b1d3a"/>
+          <path d="M142 176q18 14 36 0" stroke="#1b1d3a" stroke-width="5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div class="chip chip--a">&lt;/&gt; HTML · CSS · JS</div>
+        <div class="chip chip--b">✦ UI / UX</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container about">
+      <div class="about__art" aria-hidden="true">
+        <svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="20" width="340" height="230" rx="22" fill="#fff"/>
+          <rect x="10" y="20" width="340" height="40" rx="22" fill="#e7e8f6"/>
+          <circle cx="36" cy="40" r="6" fill="#ff6b57"/><circle cx="56" cy="40" r="6" fill="#ffc542"/><circle cx="76" cy="40" r="6" fill="#4cd08a"/>
+          <rect x="34" y="86" width="120" height="14" rx="7" fill="#4f46ff"/>
+          <rect x="34" y="114" width="220" height="10" rx="5" fill="#cfd2ec"/>
+          <rect x="34" y="136" width="180" height="10" rx="5" fill="#cfd2ec"/>
+          <rect x="34" y="158" width="240" height="10" rx="5" fill="#cfd2ec"/>
+          <rect x="34" y="190" width="90" height="30" rx="15" fill="#ff6b57"/>
+          <circle cx="290" cy="190" r="46" fill="#8b5cf6" opacity=".9"/>
+          <circle cx="262" cy="214" r="30" fill="#4f46ff" opacity=".8"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Обо мне</h2>
+       <p>Я начинал с простого монтажа видео и обработки фотографий для себя и друзей, а сегодня создаю качественный визуальный контент для социальных сетей, блогов и различных проектов. Работаю с видео и фотографиями, уделяя внимание каждой детали — от идеи и обработки до финального результата.</p>
+      <p>Мне нравится создавать атмосферные видеоролики, подбирать цветокоррекцию, работать с эффектами, переходами и композицией. Постоянно развиваю свои навыки, изучаю новые инструменты и современные тенденции в видеомонтаже и обработке фотографий.</p>
+        <ul class="about__list">
+          <li>Живу в Костанае, работаю удалённо</li>
+          <li>Разговариваю на 4 языках</li>
+          <li>Отвечаю на сообщения в течение дня</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section section--tint">
+    <div class="container">
+      <h2>Навыки</h2>
+      <p class="section__lead">Инструменты, с которыми работаю каждый день.</p>
+      <div class="skills">
+        <article class="skill">
+          <div class="skill__icon">&lt;/&gt;</div>
+          <h3>Photoshop</h3>
+          <p>Работа с рекламными билбордами.</p>
+          <div class="bar"><span class="w95"></span></div><small>95%</small>
+        </article>
+        <article class="skill">
+          <div class="skill__icon">{ }</div>
+          <h3>After effects</h3>
+          <p>Создание анимаций, работа с цветокорекцией.</p>
+          <div class="bar"><span class="w90"></span></div><small>90%</small>
+        </article>
+        <article class="skill">
+          <div class="skill__icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>Интерактивность и работа с API.</p>
+          <div class="bar"><span class="w80"></span></div><small>80%</small>
+        </article>
+        <article class="skill">
+          <div class="skill__icon">Fi</div>
+          <h3>Figma</h3>
+          <p>Макеты, прототипы, дизайн-системы.</p>
+          <div class="bar"><span class="w85"></span></div><small>85%</small>
+        </article>
+        <article class="skill">
+          <div class="skill__icon">Git</div>
+          <h3>Git и GitHub</h3>
+          <p>Ветки, ревью, командная работа.</p>
+          <div class="bar"><span class="w75"></span></div><small>75%</small>
+        </article>
+        <article class="skill">
+          <div class="skill__icon">⚡</div>
+          <h3>Производительность</h3>
+          <p>Быстрая загрузка и оптимизация.</p>
+          <div class="bar"><span class="w70"></span></div><small>70%</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Мои проекты</h2>
+      <p class="section__lead">Избранные работы последних лет.</p>
+      <div class="projects">
+        <article class="project">
+          <div class="project__cover cover-1" aria-hidden="true"></div>
+          <div class="project__body">
+            <h3>Quest Campus</h3>
+            <p>Одностраничный сайт с расписанием квестов по игре и онлайн-записью.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+            <a href="https://github.com/Ruswatermelon/my-website" target="_blank" rel="noopener" class="btn btn--small">Посмотреть проект</a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project__cover cover-2" aria-hidden="true"></div>
+          <div class="project__body">
+            <h3>Просмотр PDF</h3>
+            <p>Читалка документов прямо на сайте: откройте файл, не скачивая его.</p>
+            <ul class="tags"><li>PDF</li><li>HTML</li><li>JS</li></ul>
+            <button type="button" class="btn btn--small" data-open="pdf">Открыть</button>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project__cover cover-3" aria-hidden="true"></div>
+          <div class="project__body">
+            <h3>Видеоплеер</h3>
+            <p>Свой плеер: перемотка, громкость, скорость и полный экран.</p>
+            <ul class="tags"><li>Video</li><li>CSS</li><li>JS</li></ul>
+            <button type="button" class="btn btn--small" data-open="video">Открыть</button>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project__cover cover-4" aria-hidden="true"></div>
+          <div class="project__body">
+            <h3>Галерея 3D-модели</h3>
+            <p>Ракурсы модели в слайдере с миниатюрами и клавиатурой.</p>
+            <ul class="tags"><li>3D</li><li>CSS</li><li>JS</li></ul>
+            <button type="button" class="btn btn--small" data-open="gallery">Открыть</button>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project__cover cover-5" aria-hidden="true"></div>
+          <div class="project__body">
+            <h3>Просмотр кода</h3>
+            <p>Оформленные сниппеты с подсветкой, номерами строк и копированием.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+            <button type="button" class="btn btn--small" data-open="code">Открыть</button>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project__cover cover-6" aria-hidden="true"></div>
+          <div class="project__body">
+            <h3>Музыкальный плеер</h3>
+            <p>Плеер для моей музыки с плейлистом и загрузкой своих треков.</p>
+            <ul class="tags"><li>Audio</li><li>CSS</li><li>JS</li></ul>
+            <button type="button" class="btn btn--small" data-open="music">Открыть</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="section section--dark">
+    <div class="container contacts">
+      <div>
+        <h2>Давайте работать вместе</h2>
+        <p class="section__lead">Расскажите о задаче, и я отвечу в течение дня.</p>
+        <form class="fb" id="fbForm" novalidate>
+          <div class="fb__group">
+            <label for="fbName">Ваше имя *</label>
+            <input type="text" id="fbName" placeholder="Введите имя" autocomplete="name" required>
+            <small class="fb__error" id="fbNameError"></small>
+          </div>
+
+          <div class="fb__group">
+            <label for="fbEmail">Электронная почта *</label>
+            <input type="email" id="fbEmail" placeholder="example@mail.com" autocomplete="email" required>
+            <small class="fb__error" id="fbEmailError"></small>
+          </div>
+
+          <div class="fb__group">
+            <label for="fbTopic">Тема обращения *</label>
+            <select id="fbTopic" required>
+              <option value="">Выберите тему</option>
+              <option value="project">Заказать проект</option>
+              <option value="collab">Сотрудничество</option>
+              <option value="question">Вопрос</option>
+              <option value="review">Отзыв</option>
+            </select>
+            <small class="fb__error" id="fbTopicError"></small>
+          </div>
+
+          <div class="fb__group">
+            <label for="fbMessage">Ваше сообщение *</label>
+            <textarea id="fbMessage" rows="5" maxlength="500" placeholder="Расскажите о задаче или идее..." required></textarea>
+            <p class="fb__counter"><span id="fbCount">0</span> / 500 символов</p>
+            <small class="fb__error" id="fbMessageError"></small>
+          </div>
+
+          <fieldset class="fb__group fb__fieldset">
+            <legend>Предпочтительный способ связи</legend>
+            <label class="fb__inline"><input type="radio" name="fbContact" value="email" checked> Email</label>
+            <label class="fb__inline"><input type="radio" name="fbContact" value="none"> Не требуется</label>
+          </fieldset>
+
+          <div class="fb__group">
+            <label class="fb__inline"><input type="checkbox" id="fbAgree" required> Согласен на обработку данных *</label>
+            <small class="fb__error" id="fbAgreeError"></small>
+          </div>
+
+          <button type="submit" class="btn btn--light">Отправить обращение</button>
+        </form>
+        <div id="fbResult" aria-live="polite"></div>
+      </div>
+      <ul class="contact-list">
+        <li><a href="mailto:ruslan228vzxh@gmail.com"><span>Email</span>ruslan228vzxh@gmail.com</a></li>
+        <li><a href="https://t.me/youngplug666" target="_blank" rel="noopener"><span>Telegram</span>@youngplug666</a></li>
+        <li><a href="https://github.com/Ruswatermelon" target="_blank" rel="noopener"><span>GitHub</span>github.com/Ruswatermelon</a></li>
+        <li><a href="https://www.instagram.com/r.kusmagambetov" target="_blank" rel="noopener"><span>Instagram</span>instagram.com/r.kusmagambetov</a></li>
+        <li><a href="https://www.tiktok.com/@youngtraper_" target="_blank" rel="noopener"><span>Tik tok</span>tiktok.com/@youngtraper_</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+
+<!-- ===== Модальные окна проектов ===== -->
+
+<dialog class="modal" id="modal-pdf" aria-labelledby="t-pdf">
+  <div class="modal__box">
+    <header class="modal__head"><h3 id="t-pdf">Просмотр PDF</h3><button type="button" class="modal__x" data-close aria-label="Закрыть">✕</button></header>
+    <div class="pdf">
+      <div class="pdf__bar">
+        <span class="pdf__name" id="pdfName">cosmos.pdf</span>
+        <a class="btn btn--small" id="pdfOpen" href="files/cosmos.pdf" target="_blank" rel="noopener">В новой вкладке</a>
+      </div>
+      <iframe id="pdfFrame" class="pdf__frame" src="files/cosmos.pdf" title="Просмотр PDF"></iframe>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal" id="modal-video" aria-labelledby="t-video">
+  <div class="modal__box">
+    <header class="modal__head"><h3 id="t-video">Видеоплеер</h3><button type="button" class="modal__x" data-close aria-label="Закрыть">✕</button></header>
+    <div class="vp" id="vidWrap" tabindex="0">
+      <video id="vid" src="videos/demo.mp4" preload="metadata" playsinline></video>
+      <button type="button" class="vp__big" id="vidBig" aria-label="Воспроизвести">▶</button>
+      <p class="vp__msg" id="vidMsg" hidden>Видео пока не добавлено.</p>
+      <div class="vp__controls">
+        <input type="range" id="vidSeek" class="vp__seek" min="0" max="1000" value="0" aria-label="Перемотка">
+        <div class="vp__row">
+          <button type="button" id="vidPlay" aria-label="Пуск / пауза">▶</button>
+          <span class="vp__time" id="vidTime">0:00 / 0:00</span>
+          <span class="vp__spacer"></span>
+          <button type="button" id="vidMute" aria-label="Звук">🔊</button>
+          <input type="range" id="vidVol" class="vp__vol" min="0" max="1" step="0.05" value="1" aria-label="Громкость">
+          <select id="vidSpeed" aria-label="Скорость"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+          <button type="button" id="vidFs" aria-label="Во весь экран">⛶</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal" id="modal-gallery" aria-labelledby="t-gal">
+  <div class="modal__box">
+    <header class="modal__head"><h3 id="t-gal">Галерея 3D-модели</h3><button type="button" class="modal__x" data-close aria-label="Закрыть">✕</button></header>
+    <div class="gal">
+      <div class="gal__stage" id="galStage"></div>
+      <button type="button" class="gal__nav gal__nav--prev" id="galPrev" aria-label="Назад">‹</button>
+      <button type="button" class="gal__nav gal__nav--next" id="galNext" aria-label="Вперёд">›</button>
+      <p class="gal__count" id="galCount"></p>
+    </div>
+    <div class="gal__thumbs" id="galThumbs"></div></div>
+</dialog>
+
+<dialog class="modal" id="modal-code" aria-labelledby="t-code">
+  <div class="modal__box">
+    <header class="modal__head"><h3 id="t-code">Просмотр кода</h3><button type="button" class="modal__x" data-close aria-label="Закрыть">✕</button></header>
+    <div class="code">
+      <div class="code__top">
+        <div class="code__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="code__tabs" id="codeTabs" role="tablist"></div>
+        <button type="button" class="code__copy" id="codeCopy">Копировать</button>
+      </div>
+      <div class="code__body"><pre class="code__lines" id="codeLines" aria-hidden="true"></pre><pre class="code__src"><code id="codeSrc"></code></pre></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal" id="modal-music" aria-labelledby="t-music">
+  <div class="modal__box">
+    <header class="modal__head"><h3 id="t-music">Музыкальный плеер</h3><button type="button" class="modal__x" data-close aria-label="Закрыть">✕</button></header>
+    <div class="mp">
+      <div class="mp__now">
+        <div class="mp__disc" id="mpDisc" aria-hidden="true"></div>
+        <div class="mp__info">
+          <p class="mp__title" id="mpTitle">—</p>
+          <p class="mp__artist" id="mpArtist">—</p>
+          <p class="mp__status" id="mpStatus"></p>
+        </div>
+        <div class="mp__eq" id="mpEq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <input type="range" id="mpSeek" class="mp__seek" min="0" max="1000" value="0" aria-label="Перемотка">
+      <div class="mp__time"><span id="mpCur">0:00</span><span id="mpDur">0:00</span></div>
+      <div class="mp__ctrl">
+        <button type="button" id="mpRepeat" aria-label="Повтор" aria-pressed="false">⟲</button>
+        <button type="button" id="mpPrev" aria-label="Предыдущий">⏮</button>
+        <button type="button" id="mpPlay" class="mp__play" aria-label="Пуск / пауза">▶</button>
+        <button type="button" id="mpNext" aria-label="Следующий">⏭</button>
+        <input type="range" id="mpVol" class="mp__vol" min="0" max="1" step="0.05" value="0.8" aria-label="Громкость">
+      </div>
+      <ul class="mp__list" id="mpList"></ul>
+      <audio id="mpAudio" preload="metadata"></audio>
+    </div>
+  </div>
+</dialog>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>© 2026 Кусмагамбетов Руслан. Все права защищены.</p>
+    <nav class="footer__social" aria-label="Социальные сети">
+      <a href="https://t.me/youngplug666" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://github.com/Ruswatermelon" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.instagram.com/r.kusmagambetov" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@youngtraper_" target="_blank" rel="noopener">Tik tok</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
