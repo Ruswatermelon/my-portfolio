@@ -163,7 +163,6 @@ int main() {
     const tracks = [
       { title: 'Трек 1', artist: 'Руслан К', src: 'music/track1.mp3' },
       { title: 'Трек 2', artist: 'Руслан К', src: 'music/track2.mp3' },
-      { title: 'Трек 3', artist: 'Руслан К', src: 'music/track3.mp3' },
     ];
     let cur = 0, repeat = false;
     const status = $('#mpStatus'), playBtn = $('#mpPlay'), seek = $('#mpSeek');
